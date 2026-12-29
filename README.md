@@ -1,210 +1,115 @@
-<h1 align="center">Hi, I'm Hari Prasath SM <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img width="100%" src="assets/hero-dark.svg" alt="Hari Prasath SM — Living AI Lab. AI and ML engineer working on agents, generative AI and ML systems.">
+</picture>
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Autonomous+AI+Systems+%F0%9F%A4%96;LangGraph+%7C+LangChain+%7C+PyTorch;600%2B+LeetCode+Problems+Solved+%F0%9F%A7%A9;Patent+Published+%E2%80%94+Text-to-Image+GAN+%F0%9F%8E%A8;ML+%26+Agentic+AI+Student+%40+SIET" alt="Typing SVG"/>
-  </a>
-</p>
+I build software that turns research questions into cited reports, learns to generate images, and detects sustained eye closure in video. My background is in **AI and Data Science at SIET**.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Hariprasath-1603&label=Profile+Views&color=58A6FF&style=flat-square&labelColor=1a1b27" alt="Profile Views"/>
-</p>
+I'm open to full-time roles in machine learning and agentic AI.
 
-<hr/>
+[Portfolio](https://hariprasath-sm.tech/) · [LinkedIn](https://www.linkedin.com/in/hari-prasath-sm/) · [Email me](mailto:sm.hariprasath16@gmail.com) · [600+ problems solved on LeetCode](https://leetcode.com/u/hariprasath-sm/)
 
-<h4 align="center">
-  Final-year B.Tech AI &amp; Data Science student building end-to-end ML systems — from multi-agent LangGraph pipelines to GAN-based image generation with a published patent.<br/>
-  Actively seeking full-time ML/Agentic AI Developer roles in 2026.
-</h4>
+[Research agents](#agentscholar) · [Image generation](#visioncrafter) · [Patent application](#patent-application) · [Engineering](#engineering) · [Notebook](#lab-notebook) · [Activity](#activity)
 
-<br/>
+## AgentScholar
 
+**How do you turn one question into a report a reader can check?**
 
+I split the work across four LangGraph agents. The planner breaks a topic into smaller questions. The searcher scores each source, the synthesizer weighs conflicting evidence, and the writer produces a report with citations.
 
+[![AgentScholar research workflow from planning through source scoring and synthesis to a cited report](projects/agentscholar.svg)](https://github.com/Hariprasath-1603/AgentScholar)
 
----
+The searcher filters sources below a configurable score of 40 out of 100. The synthesizer gives priority to sources scoring 70 or higher. Those scores help decide what to read first. Readers can follow the citations to check the claims themselves.
 
-## 🔥 Streak Stats
+[Explore AgentScholar](https://github.com/Hariprasath-1603/AgentScholar) · Python · LangGraph · LangChain · Ollama · Qwen2.5-7B · SQLite
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Hariprasath-1603&theme=tokyonight&hide_border=true&background=1a1b27&stroke=70a5fd&ring=bf91f3&fire=ffaa00&currStreakLabel=bf91f3&sideLabels=70a5fd" alt="GitHub Streak"/>
-</p>
+## VisionCrafter
 
----
+**What can a generator learn from 100 random numbers?**
 
-## 🛠️ My Skills
+The generator turns a noise vector into a 64 × 64 RGB image. During training, a GoogLeNet discriminator learns to distinguish generated images from real ones. I use TensorBoard to track training and Gradio to sample the generator.
 
-### 👉 Languages & Core
+[![GAN training path from noise through a DCGAN-style generator to an RGB image evaluated by GoogLeNet](projects/visioncrafter.svg)](https://github.com/Hariprasath-1603/VisionCrafter)
 
-<p align="left">
-  &emsp;
-  <a href="https://www.python.org" target="_blank"><img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?logo=python&logoColor=white"></a>
-  &emsp;
-  <a href="https://dart.dev" target="_blank"><img alt="Dart" src="https://img.shields.io/badge/Dart-%230175C2.svg?logo=dart&logoColor=white"></a>
-  &emsp;
-  <a href="https://www.sqlite.org" target="_blank"><img alt="SQL" src="https://img.shields.io/badge/SQL-%23336791.svg?logo=postgresql&logoColor=white"></a>
-&emsp;
-</p>
+[Explore VisionCrafter](https://github.com/Hariprasath-1603/VisionCrafter) · PyTorch · TensorBoard · Gradio
 
-### 👉 Agentic AI, LLMs & Deep Learning
+### Patent application
 
-<p align="left">
-  &emsp;
-  <a href="https://www.langchain.com/langgraph" target="_blank"><img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-00A67E?style=flat&logo=langchain&logoColor=white"></a>
-  &emsp;
-  <a href="https://www.langchain.com" target="_blank"><img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white"></a>
-  &emsp;
-  <a href="https://groq.com" target="_blank"><img alt="Groq" src="https://img.shields.io/badge/Groq-F55036?style=flat&logo=groq&logoColor=white"></a>
-  &emsp;
-  <a href="https://pytorch.org" target="_blank"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"></a>
-  &emsp;
-  <a href="https://www.tensorflow.org" target="_blank"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white"></a>
-  &emsp;
-  <a href="https://huggingface.co" target="_blank"><img alt="HuggingFace" src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black"></a>
-&emsp;
-</p>
+> **Text-to-image generation**  
+> Published patent application **202541052471** · June 2025  
+> My text-to-image research combines BERT text embeddings with a GAN to guide image generation with a written prompt. The public VisionCrafter repository documents the noise-driven GAN.
 
-### 👉 RAG, Vector Search & Deployment
+## Engineering
 
-<p align="left">
-  &emsp;
-  <a href="https://github.com/facebookresearch/faiss" target="_blank"><img alt="FAISS" src="https://img.shields.io/badge/FAISS-4B8BBE?style=flat&logo=meta&logoColor=white"></a>
-  &emsp;
-  <a href="https://www.trychroma.com" target="_blank"><img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat&logoColor=white"></a>
-  &emsp;
-  <a href="https://fastapi.tiangolo.com" target="_blank"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"></a>
-  &emsp;
-  <a href="https://aws.amazon.com" target="_blank"><img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white"></a>
-  &emsp;
-  <a href="https://www.docker.com" target="_blank"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"></a>
-&emsp;
-</p>
+### [HealOPS](https://github.com/Hariprasath-1603/HealOPS)
 
-### 👉 App & Data
+I built a healthcare API with FastAPI and Docker Compose. PostgreSQL stores records, Redis caches responses, and RabbitMQ queues notifications so a request can finish before the notification is delivered.
 
-<p align="left">
-  &emsp;
-  <a href="https://flutter.dev" target="_blank"><img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white"></a>
-  &emsp;
-  <a href="https://supabase.com" target="_blank"><img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white"></a>
-  &emsp;
-  <a href="https://firebase.google.com" target="_blank"><img alt="Firebase" src="https://img.shields.io/badge/Firebase-ffca28?style=flat&logo=firebase&logoColor=black"></a>
-  &emsp;
-  <a href="https://streamlit.io" target="_blank"><img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"></a>
-&emsp;
-</p>
+[![FastAPI connected to PostgreSQL for records, Redis for caching and RabbitMQ for notifications](projects/healops.svg)](https://github.com/Hariprasath-1603/HealOPS)
 
----
+### [BlinkSense](https://github.com/Hariprasath-1603/BlinkSense)
 
-## 📊 GitHub Stats (Expand to View)
+A blink and a prolonged closure can look identical in a single frame. BlinkSense tracks eye landmarks across webcam frames with OpenCV and dlib. Sustained closure triggers an audible and visual alert.
+
+[![Six eye landmarks and an illustrative eye aspect ratio trace showing a blink followed by a longer dip below the threshold](projects/blinksense.svg)](https://github.com/Hariprasath-1603/BlinkSense)
+
+### Tools by project
+
+![Python project map connecting AgentScholar, VisionCrafter, HealOPS and BlinkSense to their main tools](assets/knowledge-graph.svg)
 
 <details>
-  <summary><b>💻 GitHub Profile Stats</b></summary>
-  <br/>
-  <p align="center">
-    <img src="https://github-widgetbox.vercel.app/api/profile?username=Hariprasath-1603&data=followers,repositories,stars,commits&theme=nautilus" alt="GitHub Profile Stats"/>
-  </p>
-  <p align="center">
-    <img src="https://github-widgetbox.vercel.app/api/skills?username=Hariprasath-1603&languages=python,dart,sql,html,css,javascript&theme=nautilus" alt="Top Languages"/>
-  </p>
-  <br/>
-  <b>Note:</b> Top languages reflects only public code and doesn't indicate depth of experience.
+<summary>More tools and team projects</summary>
+
+- **Retrieval and inference** · FAISS, ChromaDB, Hugging Face, Groq
+- **Models and numerical computing** · TensorFlow, NumPy, SciPy
+- **Apps and infrastructure** · Dart, Flutter, Supabase, Firebase, Streamlit, AWS
+- **SIH 2025** · Our five-person team built an agricultural assistant with React, FastAPI and Groq.
+- **VIT Hackathon** · Our five-person team built a medical retrieval-augmented generation system in 24 hours.
+
+</details>
+
+## Lab notebook
+
+### What should survive a failed search?
+
+In AgentScholar, a circuit breaker limits calls to a failing service. SQLite checkpoints preserve workflow progress. A separate seven-day cache lets repeat queries reuse earlier research.
+
+[See the recovery design](https://github.com/Hariprasath-1603/AgentScholar#circuit-breaker-states)
+
+### Experiments I'd run next
+
+- **Source ranking** · When two sources disagree, how often does the higher-scoring source match a human review?
+- **Generation** · With the same noise vector at every checkpoint, which visual features emerge first?
+- **Blink detection** · How does changing the webcam frame rate affect the delay before an alert?
+
+## Activity
+
+[![GitHub contributions over the latest 52 weeks, including active days, last seven days and peak daily count](assets/neural-contributions.svg)](https://github.com/Hariprasath-1603?tab=overview)
+
+Each column covers seven days. Larger nodes mean more contributions. Amber marks the busiest days, and lines connect activity across adjacent weeks.
+
+<details>
+<summary>GitHub and LeetCode stats</summary>
+
+[Public repositories](https://github.com/Hariprasath-1603?tab=repositories) · [Contribution history](https://github.com/Hariprasath-1603) · [LeetCode submissions and solve counts](https://leetcode.com/u/hariprasath-sm/)
+
+The [daily workflow](.github/workflows/update-profile.yml) rebuilds this map from GitHub's contribution calendar. [Read the generator](scripts/activity.py).
+
 </details>
 
 <details>
-  <summary><b>⚡ Recent GitHub Activity</b></summary>
-  <br/>
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hariprasath-1603&custom_title=Contribution%20Activity&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true&theme=tokyo-night" alt="Contribution Activity Graph"/>
-  </p>
+<summary>Open the hidden layer</summary>
+
+**A debugging puzzle** · A driver closes their eyes for one second. One camera captures 15 closed frames, another captures 60. A detector alerts after 30 consecutive closed frames. Which camera sounds the alarm?
+
+<details>
+<summary>Reveal the answer</summary>
+
+Only the 60 fps camera. The same threshold gives a two-second delay at 15 fps and a half-second delay at 60 fps. Try measuring elapsed time with a monotonic clock instead.
+
+</details>
 </details>
 
----
+![End of lab notes](assets/footer.svg)
 
-## 🚀 Featured Projects
-
-### 🤖 [AgentScholar](https://github.com/Hariprasath-1603/AgentScholar) — Autonomous Multi-Agent Research System
-
-**Tech Stack:** `Python` `LangGraph` `LangChain` `Ollama` `Qwen 2.5:7B` `SQLite`
-
-Production-ready 4-agent autonomous research pipeline orchestrated via LangGraph's `StateGraph`.  
-**Agents:** ResearchPlanner → ResearchSearcher → ResearchSynthesizer → ReportWriter  
-**Key Features:** Source credibility scoring (0–100) · APA/MLA/IEEE citations · SQLite checkpointing · 7-day result caching · Circuit breaker pattern
-
----
-
-### 🎨 [VisionCrafter](https://github.com/Hariprasath-1603/VisionCrafter) — Text-to-Image Generator *(Patent Published)*
-
-**Tech Stack:** `Python` `PyTorch` `BERT` `GANs` `COCO` `OpenCV`
-
-Deep learning pipeline combining BERT text encodings with GAN-based image synthesis.  
-**Trained on:** COCO dataset (100k+ image-caption pairs)  
-**Key Features:** Custom GAN architecture · Text-conditioned image generation · **Patent filed & published (App No. 202541052471, June 2025)**
-
----
-
-### 🏥 [HealOPS](https://github.com/Hariprasath-1603/HealOPS) — Healthcare Management System
-
-**Tech Stack:** `Python` `FastAPI` `PostgreSQL` `Redis` `RabbitMQ` `Docker` `JWT`
-
-Production-grade healthcare REST API with multi-container Docker orchestration.  
-**Key Features:** JWT auth · Redis caching · RabbitMQ async notifications · Rate limiting · 4-service Docker Compose setup
-
----
-
-### 👁️ [BlinkSense](https://github.com/Hariprasath-1603/BlinkSense) — Real-Time Drowsiness Detection
-
-**Tech Stack:** `Python` `OpenCV` `dlib` `NumPy` `SciPy`
-
-Real-time driver drowsiness detection using Eye Aspect Ratio (EAR) via webcam.  
-**Key Features:** EAR-based detection · Configurable thresholds · Audible + visual alerts for road safety
-
----
-
-## 🏆 Achievements
-
-| 🏆 Achievement | 📋 Details |
-|:---|:---|
-| **Patent Published** | Text-to-Image Generation — App No. 202541052471, Published June 2025 |
-| **LeetCode** | 600+ Problems Solved — [Profile](https://www.leetcode.com/hariprasath-sm) |
-| **SIH 2025** | AI-powered agricultural assistant — React, FastAPI, Groq LLM (5-member team) |
-| **VIT Hackathon** | Medical RAG System — 92% retrieval accuracy (24hrs, 5-member team) |
-
----
-
-## 🟡 Pac-Man Contribution Graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hariprasath-1603/Hariprasath-1603/output/pacman-contribution-graph-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hariprasath-1603/Hariprasath-1603/output/pacman-contribution-graph.svg"/>
-    <img alt="Pac-Man eating contributions" src="https://raw.githubusercontent.com/Hariprasath-1603/Hariprasath-1603/output/pacman-contribution-graph.svg"/>
-  </picture>
-</p>
-
-
-
-## 💬 Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-</p>
-
----
-
-## 🙋 Let's Connect
-
-<p align="center">
-  <a href="https://hariprasath-sm.tech/"><img src="https://img.icons8.com/bubbles/50/000000/web.png" alt="Portfolio"/></a>
-  <a href="mailto:sm.hariprasath16@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" alt="Gmail"/></a>
-  <a href="https://github.com/Hariprasath-1603"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GitHub"/></a>
-  <a href="https://linkedin.com/in/hari-prasath-sm"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn"/></a>
-</p>
-
-<p align="center">
-  <i>"Good ML is not just a model that trains — it's a system that thinks, recovers, and delivers."</i>
-</p>
-
-<p align="center">
-  <b>⭐ If you find my work valuable, star my repositories and let's connect!</b>
-</p>
+**Working on research agents or generative models?** [Send me a question or an experiment](mailto:sm.hariprasath16@gmail.com).

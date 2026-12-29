@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 70" width="1000" height="70" role="img">
+<title>End of lab notes</title>
+<style>
+text{font-family:'Space Grotesk',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono',monospace}
+@media (prefers-reduced-motion:no-preference){
+.flow{stroke-dasharray:8 172;animation:travel 4s linear infinite}
+.reveal{animation:enter 1.6s ease-out}
+.pulse{animation:beat 3s ease-in-out infinite alternate}
+}
+@media (prefers-reduced-motion:reduce){.flow{display:none}}
+@keyframes travel{to{stroke-dashoffset:-180}}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes beat{to{opacity:.35}}
+</style>
+<rect width="100%" height="100%" rx="18" fill="#0c1422"/>
+<path d="M30 35H425L444 20 465 50 490 10 510 60 535 20 555 35H970" fill="none" stroke="#41e5c3" opacity=".38" stroke-width="2"/><path d="M30 35H425L444 20 465 50 490 10 510 60 535 20 555 35H970" fill="none" stroke="#41e5c3" class="flow" stroke-width="3" stroke-linecap="round"/><circle cx="30.0" cy="35.0" r="5" fill="#41e5c3" /><circle cx="970.0" cy="35.0" r="5" fill="#af99ff" />
+</svg>

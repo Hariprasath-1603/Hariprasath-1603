@@ -1,0 +1,39 @@
+name: Refresh Living AI Lab
+on:
+  schedule:
+    - cron: '27 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/update-profile.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: living-ai-lab
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build illustrations
+        run: python3 -B scripts/art.py
+      - name: Read GitHub activity
+        env:
+          OWNER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/activity.py
+      - name: Validate and publish changed artwork
+        run: |
+          python3 -B scripts/check.py
+          git add assets/*.svg projects/*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh lab graphics and contribution activity'
+          git push

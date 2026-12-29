@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 252" width="1000" height="252" role="img">
+<title>FastAPI — PostgreSQL, Redis, RabbitMQ</title>
+<style>
+text{font-family:'Space Grotesk',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono',monospace}
+@media (prefers-reduced-motion:no-preference){
+.flow{stroke-dasharray:8 172;animation:travel 4s linear infinite}
+.reveal{animation:enter 1.6s ease-out}
+.pulse{animation:beat 3s ease-in-out infinite alternate}
+}
+@media (prefers-reduced-motion:reduce){.flow{display:none}}
+@keyframes travel{to{stroke-dashoffset:-180}}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes beat{to{opacity:.35}}
+</style>
+<rect width="100%" height="100%" rx="18" fill="#0c1422"/>
+<path d="M200 126C290 126 275 54 365 54" fill="none" stroke="#41e5c3" opacity=".38" stroke-width="2"/><path d="M200 126C290 126 275 54 365 54" fill="none" stroke="#41e5c3" class="flow" stroke-width="3" stroke-linecap="round"/><circle cx="365.0" cy="54.0" r="6" fill="#41e5c3" /><text x="390" y="62" font-size="24" fill="#41e5c3" text-anchor="start" font-weight="bold">PostgreSQL</text>
+<text x="605" y="61" font-size="20" fill="#eff7ff" text-anchor="start" >Persistent records</text>
+<path d="M200 126C290 126 275 126 365 126" fill="none" stroke="#af99ff" opacity=".38" stroke-width="2"/><path d="M200 126C290 126 275 126 365 126" fill="none" stroke="#af99ff" class="flow" stroke-width="3" stroke-linecap="round"/><circle cx="365.0" cy="126.0" r="6" fill="#af99ff" /><text x="390" y="134" font-size="24" fill="#af99ff" text-anchor="start" font-weight="bold">Redis</text>
+<text x="605" y="133" font-size="20" fill="#eff7ff" text-anchor="start" >Response cache</text>
+<path d="M200 126C290 126 275 198 365 198" fill="none" stroke="#ffc46b" opacity=".38" stroke-width="2"/><path d="M200 126C290 126 275 198 365 198" fill="none" stroke="#ffc46b" class="flow" stroke-width="3" stroke-linecap="round"/><circle cx="365.0" cy="198.0" r="6" fill="#ffc46b" /><text x="390" y="206" font-size="24" fill="#ffc46b" text-anchor="start" font-weight="bold">RabbitMQ</text>
+<text x="605" y="205" font-size="20" fill="#eff7ff" text-anchor="start" >Notification queue</text>
+<text x="36" y="136" font-size="32" fill="#eff7ff" text-anchor="start" font-weight="bold">FastAPI</text>
+
+</svg>

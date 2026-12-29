@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img">
+<title>Plan → Search → Synthesize → Write</title>
+<style>
+text{font-family:'Space Grotesk',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono',monospace}
+@media (prefers-reduced-motion:no-preference){
+.flow{stroke-dasharray:8 172;animation:travel 4s linear infinite}
+.reveal{animation:enter 1.6s ease-out}
+.pulse{animation:beat 3s ease-in-out infinite alternate}
+}
+@media (prefers-reduced-motion:reduce){.flow{display:none}}
+@keyframes travel{to{stroke-dashoffset:-180}}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes beat{to{opacity:.35}}
+</style>
+<rect width="100%" height="100%" rx="18" fill="#0c1422"/>
+<path d="M125 70H875" fill="none" stroke="#41e5c3" opacity=".38" stroke-width="2"/><path d="M125 70H875" fill="none" stroke="#41e5c3" class="flow" stroke-width="3" stroke-linecap="round"/><circle cx="125.0" cy="70.0" r="37" fill="#0c1422" /><circle cx="125.0" cy="70.0" r="32" fill="none" stroke="#41e5c3" stroke-width="2"/><text x="125" y="78" font-size="22" fill="#41e5c3" text-anchor="middle" class="mono">01</text>
+<text x="125" y="145" font-size="26" fill="#eff7ff" text-anchor="middle" font-weight="bold">Plan</text>
+<text x="125" y="179" font-size="20" fill="#aec0d6" text-anchor="middle" >Research questions</text>
+<circle cx="375.0" cy="70.0" r="37" fill="#0c1422" /><circle cx="375.0" cy="70.0" r="32" fill="none" stroke="#af99ff" stroke-width="2"/><text x="375" y="78" font-size="22" fill="#af99ff" text-anchor="middle" class="mono">02</text>
+<text x="375" y="145" font-size="26" fill="#eff7ff" text-anchor="middle" font-weight="bold">Search</text>
+<text x="375" y="179" font-size="20" fill="#aec0d6" text-anchor="middle" >Score sources</text>
+<circle cx="625.0" cy="70.0" r="37" fill="#0c1422" /><circle cx="625.0" cy="70.0" r="32" fill="none" stroke="#41e5c3" stroke-width="2"/><text x="625" y="78" font-size="22" fill="#41e5c3" text-anchor="middle" class="mono">03</text>
+<text x="625" y="145" font-size="26" fill="#eff7ff" text-anchor="middle" font-weight="bold">Synthesize</text>
+<text x="625" y="179" font-size="20" fill="#aec0d6" text-anchor="middle" >Compare evidence</text>
+<circle cx="875.0" cy="70.0" r="37" fill="#0c1422" /><circle cx="875.0" cy="70.0" r="32" fill="none" stroke="#ffc46b" stroke-width="2"/><text x="875" y="78" font-size="22" fill="#ffc46b" text-anchor="middle" class="mono">04</text>
+<text x="875" y="145" font-size="26" fill="#eff7ff" text-anchor="middle" font-weight="bold">Write</text>
+<text x="875" y="179" font-size="20" fill="#aec0d6" text-anchor="middle" >Cited report</text>
+
+</svg>
