@@ -7,7 +7,7 @@ I build software that turns research questions into cited reports, learns to gen
 
 I'm open to full-time roles in machine learning and agentic AI.
 
-[Portfolio](https://hariprasath-sm.tech/) · [LinkedIn](https://www.linkedin.com/in/hari-prasath-sm/) · [Email me](mailto:sm.hariprasath16@gmail.com) · [600+ problems solved on LeetCode](https://leetcode.com/u/hariprasath-sm/)
+[Portfolio](https://hariprasath-sm.tech/) · [LinkedIn](https://www.linkedin.com/in/sm-hari-prasath/) · [Email me](mailto:sm.hariprasath16@gmail.com) · [600+ problems solved on LeetCode](https://leetcode.com/u/hariprasath-sm/)
 
 [Research agents](#agentscholar) · [Image generation](#visioncrafter) · [Patent application](#patent-application) · [Engineering](#engineering) · [Notebook](#lab-notebook) · [Activity](#activity)
 
