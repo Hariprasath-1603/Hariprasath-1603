@@ -16,9 +16,9 @@
 
 ## Explore the lab
 
-**[Research agents](#agentscholar) · [Image generation](#visioncrafter) · [Healthcare API](#healops) · [Computer vision](#blinksense)**
+**[Research agents](https://github.com/Hariprasath-1603#user-content-agentscholar) · [Image generation](https://github.com/Hariprasath-1603#user-content-visioncrafter) · [Healthcare API](https://github.com/Hariprasath-1603#user-content-healops) · [Computer vision](https://github.com/Hariprasath-1603#user-content-blinksense)**
 
-[Patent application](#patent-application) · [Tools](#tools-by-project) · [Lab notebook](#lab-notebook) · [Activity](#activity)
+[Patent application](https://github.com/Hariprasath-1603#user-content-patent-application) · [Tools](https://github.com/Hariprasath-1603#user-content-tools-by-project) · [Lab notebook](https://github.com/Hariprasath-1603#user-content-lab-notebook) · [Activity](https://github.com/Hariprasath-1603#user-content-activity)
 
 Select a diagram to open the code, or expand a question to see how the system works.
 
@@ -39,7 +39,7 @@ The searcher filters sources below a configurable score of 40 out of 100. The sy
 
 </details>
 
-[View code](https://github.com/Hariprasath-1603/AgentScholar) · [Back to the lab](#explore-the-lab)
+[View code](https://github.com/Hariprasath-1603/AgentScholar) · [Back to the lab](https://github.com/Hariprasath-1603#user-content-explore-the-lab)
 
 ## VisionCrafter
 
@@ -56,7 +56,7 @@ During training, a GoogLeNet discriminator learns to distinguish generated image
 
 </details>
 
-[View code](https://github.com/Hariprasath-1603/VisionCrafter) · [Back to the lab](#explore-the-lab)
+[View code](https://github.com/Hariprasath-1603/VisionCrafter) · [Back to the lab](https://github.com/Hariprasath-1603#user-content-explore-the-lab)
 
 ### Patent application
 
@@ -79,7 +79,7 @@ PostgreSQL stores records, Redis caches responses, and RabbitMQ queues notificat
 
 </details>
 
-[View code](https://github.com/Hariprasath-1603/HealOPS) · [Back to the lab](#explore-the-lab)
+[View code](https://github.com/Hariprasath-1603/HealOPS) · [Back to the lab](https://github.com/Hariprasath-1603#user-content-explore-the-lab)
 
 ## BlinkSense
 
@@ -90,13 +90,13 @@ BlinkSense tracks eye closure across webcam frames and triggers a visual and aud
 <details>
 <summary><strong>How can a camera tell a blink from sustained closure?</strong></summary>
 
-A single frame can look the same in both cases. BlinkSense measures the eye aspect ratio across frames and checks how long it stays below a threshold. [Try the frame-rate puzzle](#lab-notebook).
+A single frame can look the same in both cases. BlinkSense measures the eye aspect ratio across frames and checks how long it stays below a threshold. [Try the frame-rate puzzle](https://github.com/Hariprasath-1603#user-content-lab-notebook).
 
 **Tools** · OpenCV · dlib · NumPy · SciPy
 
 </details>
 
-[View code](https://github.com/Hariprasath-1603/BlinkSense) · [Back to the lab](#explore-the-lab)
+[View code](https://github.com/Hariprasath-1603/BlinkSense) · [Back to the lab](https://github.com/Hariprasath-1603#user-content-explore-the-lab)
 
 ## Tools by project
 
@@ -174,6 +174,6 @@ The [daily workflow](.github/workflows/update-profile.yml) rebuilds this map fro
 ![End of lab notes](assets/footer.svg)
 
 <p align="center">
-  <a href="#explore-the-lab">Back to the lab</a> ·
+  <a href="https://github.com/Hariprasath-1603#user-content-explore-the-lab">Back to the lab</a> ·
   <a href="mailto:sm.hariprasath16@gmail.com">Suggest an experiment</a>
 </p>
